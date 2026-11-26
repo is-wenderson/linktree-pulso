@@ -230,7 +230,6 @@
       font-size:13.6px;
       line-height:1.45;
       color:var(--text-dim);
-      word-break:break-all;
     }
 
     .arrow{
@@ -296,6 +295,18 @@
       line-height:1.5;
     }
 
+    .hint-box{
+      margin-top:24px;
+      padding:14px 16px;
+      border-radius:18px;
+      background:rgba(23,191,99,.08);
+      border:1px solid rgba(23,191,99,.25);
+      color:var(--text-dim);
+      font-size:13.2px;
+      line-height:1.55;
+      text-align:center;
+    }
+
     svg{display:block}
 
     @media (max-width:480px){
@@ -331,7 +342,67 @@
 
         <div class="eyebrow"><span class="dot"></span>Central de links</div>
         <h1>Todos os acessos do Pulso Clínico em um só lugar</h1>
-        <p class="lead">Use esta página para abrir rapidamente o formulário de satisfação, manifestar interesse nas próximas edições e acessar os perfis oficiais do Pulso Clínico e dos parceiros.</p>
+        <p class="lead">Acesse os principais links do Pulso Clínico, a comunidade exclusiva para sócios e proprietários de clínicas e os perfis oficiais dos parceiros.</p>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Links principais</h2>
+        <div class="link-list">
+          <a class="link-button primary" href="https://pesquisa-pulso.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <div class="icon-circle">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 7H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M8 17H12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M7 3H17C18.1046 3 19 3.89543 19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3Z" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="link-copy">
+              <strong>Formulário de satisfação</strong>
+              <span>Compartilhe sua experiência no Pulso Clínico.</span>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+
+          <a class="link-button" href="https://pulso-clinico-forms.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <div class="icon-circle">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 3V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M17 3V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 9H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 5H19C20.1046 5 21 5.89543 21 7V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V7C3 5.89543 3.89543 5 5 5Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 13H8.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M12 13H12.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M16 13H16.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="link-copy">
+              <strong>Inscrição nos próximos eventos</strong>
+              <span>Cadastre seu interesse nas próximas edições.</span>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">Comunidade para sócios e proprietários</h2>
+        <div class="link-list" id="event-links">
+          <a class="link-button" href="https://chat.whatsapp.com/GQsMKFGrOQ01yyFju6XcVE" target="_blank" rel="noopener noreferrer">
+            <div class="icon-circle">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 14L14 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M8.5 16.5L6.5 18.5C5.11929 19.8807 2.88071 19.8807 1.5 18.5C0.119288 17.1193 0.119288 14.8807 1.5 13.5L5 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M15.5 7.5L17.5 5.5C18.8807 4.11929 21.1193 4.11929 22.5 5.5C23.8807 6.88071 23.8807 9.11929 22.5 10.5L19 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="link-copy">
+              <strong>Acesse a comunidade</strong>
+              <span>Grupo exclusivo para sócios e proprietários de clínicas.</span>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+        </div>
       </div>
 
       <div class="section">
@@ -372,63 +443,39 @@
             </div>
             <div class="arrow">›</div>
           </a>
-        </div>
-      </div>
 
-      <div class="section">
-        <h2 class="section-title">Acessos principais</h2>
-        <div class="link-list">
-          <a class="link-button primary" href="https://pesquisa-pulso.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <div class="icon-circle">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M8 7H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M8 12H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M8 17H12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M7 3H17C18.1046 3 19 3.89543 19 5V19C19 20.1046 18.1046 21 17 21H7C5.89543 21 5 20.1046 5 19V5C5 3.89543 5.89543 3 7 3Z" stroke="currentColor" stroke-width="2"/>
-              </svg>
-            </div>
-            <div class="link-copy">
-              <strong>Formulário de satisfação</strong>
-              <span>Receba o feedback do evento em um só clique.</span>
+          <a class="profile-card" href="https://www.instagram.com/licenceconsultoria/" target="_blank" rel="noopener noreferrer">
+            <div class="profile-logo"><img src="logo_license.png" alt="License Consultoria"></div>
+            <div class="profile-copy">
+              <strong>License Consultoria</strong>
+              <span>Acompanhe o perfil oficial da License Consultoria.</span>
             </div>
             <div class="arrow">›</div>
           </a>
 
-          <a class="link-button" href="https://pulso-clinico-forms.vercel.app/" target="_blank" rel="noopener noreferrer">
-            <div class="icon-circle">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M7 3V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M17 3V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M4 9H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M5 5H19C20.1046 5 21 5.89543 21 7V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V7C3 5.89543 3.89543 5 5 5Z" stroke="currentColor" stroke-width="2"/>
-                <path d="M8 13H8.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M12 13H12.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M16 13H16.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <div class="link-copy">
-              <strong>Inscreva-se nos próximos eventos</strong>
-              <span>Cadastre seu interesse para receber novidades das próximas edições.</span>
+          <a class="profile-card" href="https://www.instagram.com/agape_contabilidade_digital/" target="_blank" rel="noopener noreferrer">
+            <div class="profile-logo"><img src="logo_agape.png" alt="Ágape Contabilidade Digital"></div>
+            <div class="profile-copy">
+              <strong>Ágape Contabilidade Digital</strong>
+              <span>Acompanhe o perfil oficial da Ágape.</span>
             </div>
             <div class="arrow">›</div>
           </a>
-        </div>
-      </div>
 
-      <div class="section">
-        <h2 class="section-title">Links do evento</h2>
-        <div class="link-list" id="event-links">
-          <a class="link-button" href="https://chat.whatsapp.com/DlIE8xhpFLMCQeQ2hOkwF6?s=cl&amp;p=a&amp;mlu=4&amp;ilr=4" target="_blank" rel="noopener noreferrer">
-            <div class="icon-circle">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M10 14L14 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M8.5 16.5L6.5 18.5C5.11929 19.8807 2.88071 19.8807 1.5 18.5C0.119288 17.1193 0.119288 14.8807 1.5 13.5L5 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M15.5 7.5L17.5 5.5C18.8807 4.11929 21.1193 4.11929 22.5 5.5C23.8807 6.88071 23.8807 9.11929 22.5 10.5L19 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-              </svg>
+          <a class="profile-card" href="https://www.instagram.com/bjuproducoes/" target="_blank" rel="noopener noreferrer">
+            <div class="profile-logo"><img src="logo_bju.png" alt="Bju Produções"></div>
+            <div class="profile-copy">
+              <strong>Bju Produções</strong>
+              <span>Acompanhe o perfil oficial da Bju Produções.</span>
             </div>
-            <div class="link-copy">
-              <strong>Acesse a comunidade</strong>
-              <span>Entre no grupo exclusivo no WhatsApp.</span>
+            <div class="arrow">›</div>
+          </a>
+
+          <a class="profile-card" href="https://www.instagram.com/lelesouzaconteudo/" target="_blank" rel="noopener noreferrer">
+            <div class="profile-logo"><img src="logo_socialmind.png" alt="SocialMind"></div>
+            <div class="profile-copy">
+              <strong>SocialMind</strong>
+              <span>Acompanhe o perfil oficial da SocialMind.</span>
             </div>
             <div class="arrow">›</div>
           </a>
